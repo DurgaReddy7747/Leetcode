@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/DurgaReddy7747/Leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/DurgaReddy7747/Leetcode/tree/master/0053-maximum-subarray) |
 | [0219-contains-duplicate-ii](https://github.com/DurgaReddy7747/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/DurgaReddy7747/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/DurgaReddy7747/Leetcode/tree/master/0035-search-insert-position) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/DurgaReddy7747/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Stack
 |  |
