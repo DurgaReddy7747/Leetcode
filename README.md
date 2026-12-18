@@ -56,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/DurgaReddy7747/Leetcode/tree/master/2413-smallest-even-multiple) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/DurgaReddy7747/Leetcode/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
